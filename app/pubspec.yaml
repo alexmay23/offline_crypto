@@ -4,7 +4,7 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.7.2
+  sdk: ^3.11.1
 
 dependencies:
   flutter:
@@ -12,13 +12,20 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   collection: ^1.19.1
+  crypto: ^3.0.7
   cupertino_icons: ^1.0.8
+  ffi: ^2.1.4
+  flutter_blue_plus: ^2.3.17
+  flutter_ed448: ^0.2.1
   flutter_secure_storage: ^10.2.0
   flutter_simple_dependency_injection: ^2.0.0
   go_router: ^17.1.0
   hive_flutter: ^1.1.0
   http: ^1.6.0
   intl: ^0.20.2
+  mldsa_native: ^1.1.0
+  offline_core_ffi:
+    path: packages/offline_core_ffi
   provider: ^6.1.5+1
   rxdart: ^0.28.0
 
