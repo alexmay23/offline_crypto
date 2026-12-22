@@ -1,0 +1,11 @@
+[package]
+name = "offline-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shared TON cell, note-chain, and auth-message core for Flutter and BLE firmware"
+
+[dependencies]
+outscript = { version = "0.4.2", default-features = false, features = ["alloc", "ton"] }
+sha2 = { version = "0.10", default-features = false }
+ed25519-dalek = { version = "2", default-features = false, features = ["alloc", "fast"] }

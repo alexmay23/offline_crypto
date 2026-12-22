@@ -1,0 +1,84 @@
+{
+  "@@locale": "en",
+  "appTitle": "App Template",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "notesTitle": "Notes",
+  "@notesTitle": {
+    "description": "Title of the notes list screen"
+  },
+  "addNote": "Add note",
+  "@addNote": {
+    "description": "Button and tooltip to create a note"
+  },
+  "noteTitleLabel": "Title",
+  "@noteTitleLabel": {
+    "description": "Label for the note title field"
+  },
+  "noteTitleHint": "What is on your mind?",
+  "@noteTitleHint": {
+    "description": "Hint for the note title field"
+  },
+  "noteTitleRequired": "Please enter a title",
+  "@noteTitleRequired": {
+    "description": "Validation message shown for an empty note title"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save action"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete action"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel action"
+  },
+  "ok": "Ok",
+  "@ok": {
+    "description": "Confirm action"
+  },
+  "goBack": "Go back",
+  "@goBack": {
+    "description": "Back button text"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "loadMore": "Load more",
+  "@loadMore": {
+    "description": "Load more button text"
+  },
+  "emptyNotes": "No notes yet. Add your first one!",
+  "@emptyNotes": {
+    "description": "Empty state for the notes list"
+  },
+  "errorHappened": "Something went wrong",
+  "@errorHappened": {
+    "description": "Default title for error sheets"
+  },
+  "unknownError": "Something went wrong. Please try again.",
+  "@unknownError": {
+    "description": "Fallback error description"
+  },
+  "permissionDenied": "Permission denied",
+  "@permissionDenied": {
+    "description": "Error text for HTTP 403"
+  },
+  "notFound": "Not found",
+  "@notFound": {
+    "description": "Error text for HTTP 404"
+  },
+  "areYouSureWantTo": "Are you sure you want to {action}?",
+  "@areYouSureWantTo": {
+    "description": "Confirmation question for destructive or important actions",
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  }
+}
